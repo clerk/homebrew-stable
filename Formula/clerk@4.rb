@@ -6,23 +6,23 @@ class ClerkAT4 < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/clerk/cli/releases/download/v4.6.0/homebrew-clerk-darwin-arm64.tar.gz"
-      sha256 "df724417ece5ad39fc47a13ba130f7f2ad677043535bde6ee2780e9f8b94276c"
+      url "https://github.com/clerk/cli/releases/download/v4.7.0/homebrew-clerk-darwin-arm64.tar.gz"
+      sha256 "9bd4058c0f4fd7fff74f2b1f2b83577023a111215a51e0bf7ffa89e7c2498467"
     end
     on_intel do
-      url "https://github.com/clerk/cli/releases/download/v4.6.0/homebrew-clerk-darwin-x64.tar.gz"
-      sha256 "59f4d500a4c93140ff90675231ebd544ef9882df2fbab12450d21e7050cf338c"
+      url "https://github.com/clerk/cli/releases/download/v4.7.0/homebrew-clerk-darwin-x64.tar.gz"
+      sha256 "e693c69c886dcfc1546b148b430bc6a18c7f197e13b79ccef32a02b64c333710"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/clerk/cli/releases/download/v4.6.0/homebrew-clerk-linux-arm64.tar.gz"
-      sha256 "beabdbb33f1fb8459e77676441fcd304b25b93786e3bbdd77b7b40bda9df2688"
+      url "https://github.com/clerk/cli/releases/download/v4.7.0/homebrew-clerk-linux-arm64.tar.gz"
+      sha256 "51cb2d9d8bd4e543b63db164aac3bc59740a0b23791ad170fc3b929a33efa070"
     end
     on_intel do
-      url "https://github.com/clerk/cli/releases/download/v4.6.0/homebrew-clerk-linux-x64.tar.gz"
-      sha256 "c9f39e1b410eaee18d946649280d335a0de51d9a7726ed5a4769cd9ae352b53a"
+      url "https://github.com/clerk/cli/releases/download/v4.7.0/homebrew-clerk-linux-x64.tar.gz"
+      sha256 "86ffb0cf14f3788413de6f7e12ce3ed54c0cc5639e6769a17f7704f4f2dc667b"
     end
   end
 
